@@ -8,35 +8,35 @@ Most of my production work sits in private company repositories, so here's a sho
 
 ### Selected work
 
-**Laundry workflow system** (Varari Global Laundry Co., Kuwait)
-Tracks every garment through washing, drying and ironing using barcode and worker-ID scanning. I built the supervisor desktop app, the worker app for Android touch devices, and the admin dashboard with branch, date, item and price filters.
-React, Node.js, MySQL
+**Laundry workflow system** (Varari Global Laundry Co., Kuwait)  
+Tracks every garment through washing, drying and ironing using barcode and worker-ID scanning. I built the supervisor desktop app, the worker app for Android touch devices, and the admin dashboard with branch, date, item and price filters.  
+<sub>React, Node.js, MySQL</sub>
 
-**Inventory and stock submission**
-Monthly stock submission with category filtering, cookie-based login and role-based access.
-React, Node.js
+**Inventory and stock submission**  
+Monthly stock submission with category filtering, cookie-based login and role-based access.  
+<sub>React, Node.js</sub>
 
-**Bilingual admin dashboard**
-Reporting dashboard with an English/Arabic switch and full RTL/LTR layout support.
-React, MUI
+**Bilingual admin dashboard**  
+Reporting dashboard with an English/Arabic switch and full RTL/LTR layout support.  
+<sub>React, MUI</sub>
 
-**Cloud cost dashboard**
-Dashboard for tracking and breaking down cloud spend.
-React, TypeScript
+**Cloud cost dashboard**  
+Dashboard for tracking and breaking down cloud spend.  
+<sub>React, TypeScript</sub>
 
-**Interactive GIS map**
-Clickable region map with custom SVG layers for a GIS company.
-Angular, Leaflet
+**Interactive GIS map**  
+Clickable region map with custom SVG layers for a GIS company.  
+<sub>Angular, Leaflet</sub>
 
-**AI assistant platform** (in progress)
-A chat assistant that answers over each client's own data, with the data kept separate per client.
-TypeScript, LLM APIs, RAG
+**AI assistant platform** (in progress)  
+A chat assistant that answers over each client's own data, with the data kept separate per client.  
+<sub>TypeScript, LLM APIs, RAG</sub>
 
 ### Stack
 
-**Frontend:** React, Next.js, Angular, TypeScript, JavaScript, Tailwind CSS, SCSS, MUI
-**Backend:** Node.js, Express, FastAPI, Java / Spring Boot, Laravel
-**Databases:** MySQL, PostgreSQL
+**Frontend:** React, Next.js, Angular, TypeScript, JavaScript, Tailwind CSS, SCSS, MUI  
+**Backend:** Node.js, Express, FastAPI, Java / Spring Boot, Laravel  
+**Databases:** MySQL, PostgreSQL  
 **Other:** Git, Docker, AWS, CI/CD, Claude and OpenAI APIs
 
 ### Contact
