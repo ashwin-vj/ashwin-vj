@@ -99,17 +99,12 @@
 
 ## 📌 Featured repositories
 
-- 🔐 [**auth-dashboard-app**](https://github.com/ashwin-vj/auth-dashboard-app) — authentication flow + protected dashboard
-- 🎟️ [**Booth-Booking**](https://github.com/ashwin-vj/Booth-Booking) — booth reservation UI
-- ⚛️ [**laravel-react**](https://github.com/ashwin-vj/laravel-react) — full stack app with a Laravel API and a React frontend
-
----
-
-## 📈 GitHub activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ashwin-vj&theme=react-dark&hide_border=true&area=true" alt="Contribution graph" width="95%" />
-</p>
+| Repo | What it is | Stack |
+|---|---|---|
+| 🔐 [**auth-dashboard-app**](https://github.com/ashwin-vj/auth-dashboard-app) · [Live demo](https://auth-dashboard-app-taupe.vercel.app) | Full-stack user dashboard with JWT authentication and charts | React 19 · Express · MySQL · JWT |
+| 🎟️ [**Booth-Booking**](https://github.com/ashwin-vj/Booth-Booking) | Interactive event booth floor plan with hover pricing and booking flow | Vanilla JS · HTML · CSS |
+| ⚙️ [**laravel-react**](https://github.com/ashwin-vj/laravel-react) | Full-stack app with a Laravel backend and React frontend | Laravel · React · MySQL |
+| 🚀 [**Express**](https://github.com/ashwin-vj/Express) | Node.js / Express routing, REST handlers and cookies | Node.js · Express |
 
 ---
 
