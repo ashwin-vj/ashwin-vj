@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="Ashwin Vijay — Full Stack Developer and AI Engineer, Dubai">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0F1F"/>
+      <stop offset="1" stop-color="#111733"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.18" cy="0.1" r="0.6">
+      <stop offset="0" stop-color="#5B5BF6" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#5B5BF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.9" cy="1" r="0.55">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.1" fill="#ffffff" fill-opacity="0.06"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      .cursor { animation: blink 1.1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      .l1 { animation: show 0.01s 0.4s both; }
+      .l2 { animation: show 0.01s 0.9s both; }
+      .l3 { animation: show 0.01s 1.5s both; }
+      .l4 { animation: show 0.01s 2.0s both; }
+      .l5 { animation: show 0.01s 2.6s both; }
+      .l6 { animation: show 0.01s 3.1s both; }
+      @keyframes show { from { opacity: 0; } to { opacity: 1; } }
+    </style>
+  </defs>
+
+  <rect width="1280" height="340" rx="16" fill="url(#bg)"/>
+  <rect width="1280" height="340" rx="16" fill="url(#dots)"/>
+  <rect width="1280" height="340" rx="16" fill="url(#glow1)"/>
+  <rect width="1280" height="340" rx="16" fill="url(#glow2)"/>
+
+  <!-- left: identity -->
+  <g class="sans">
+    <text x="72" y="104" fill="#22D3EE" font-size="15" font-weight="600" letter-spacing="3">DUBAI, UAE · 4+ YEARS</text>
+    <text x="70" y="168" fill="#F8FAFC" font-size="58" font-weight="700" letter-spacing="-1">Ashwin Vijay</text>
+    <rect x="72" y="188" width="64" height="4" rx="2" fill="url(#accent)"/>
+    <text x="72" y="232" fill="#CBD5E1" font-size="24" font-weight="500">Full Stack Developer · AI Engineer</text>
+    <text x="72" y="268" fill="#7C8BA5" font-size="17">I build the web apps teams use every day,</text>
+    <text x="72" y="292" fill="#7C8BA5" font-size="17">and AI agents that work on a company's own data.</text>
+  </g>
+
+  <!-- right: terminal -->
+  <g transform="translate(700 58)">
+    <rect width="512" height="224" rx="12" fill="#0B1226" stroke="#26304F"/>
+    <rect width="512" height="36" rx="12" fill="#131B36"/>
+    <rect y="24" width="512" height="12" fill="#131B36"/>
+    <circle cx="22" cy="18" r="6" fill="#FF5F57"/>
+    <circle cx="42" cy="18" r="6" fill="#FEBC2E"/>
+    <circle cx="62" cy="18" r="6" fill="#28C840"/>
+    <text x="256" y="23" text-anchor="middle" class="mono" fill="#64748B" font-size="13">~/ashwin</text>
+
+    <g class="mono" font-size="15">
+      <text class="l1" x="22" y="68"><tspan fill="#22D3EE">❯</tspan><tspan fill="#E2E8F0">&#160;whoami</tspan></text>
+      <text class="l2" x="22" y="92" fill="#94A3B8">full stack dev · react · angular · node</text>
+      <text class="l3" x="22" y="124"><tspan fill="#22D3EE">❯</tspan><tspan fill="#E2E8F0">&#160;agent run --rag --tools --mcp</tspan></text>
+      <text class="l4" x="22" y="148" fill="#94A3B8"><tspan fill="#28C840">✓</tspan>&#160;context retrieved · client data isolated</text>
+      <text class="l5" x="22" y="172" fill="#94A3B8"><tspan fill="#28C840">✓</tspan>&#160;answer grounded in sources</text>
+      <text class="l6" x="22" y="204"><tspan fill="#22D3EE">❯</tspan><tspan fill="#E2E8F0">&#160;open-to-work</tspan><tspan class="cursor" fill="#22D3EE">&#160;▍</tspan></text>
+    </g>
+  </g>
+</svg>
