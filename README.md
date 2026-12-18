@@ -1,4 +1,4 @@
-## Ashwin Vijay
+<img src="assets/banner.svg" alt="Ashwin Vijay, Full Stack Developer and AI Engineer, Dubai" width="100%" />
 
 Full stack developer based in Dubai, with 4+ years of experience building web applications for companies in the UAE, Kuwait and India.
 
